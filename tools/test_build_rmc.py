@@ -1,0 +1,49 @@
+"""Exercise package decoding and delta validation without game data."""
+import hashlib
+import lzma
+from pathlib import Path
+import runpy
+import struct
+import tempfile
+import unittest
+import zlib
+
+from kh2_package import HED, HD, decrypt_prefix, egs_mask
+
+builder = runpy.run_path(str(Path(__file__).with_name('build-rmc.py')))
+
+
+class BuilderTest(unittest.TestCase):
+    def test_packages(self):
+        original = bytes(range(256)) * 4
+        name = 'obj/test.mset'
+        pin = hashlib.sha256(original).hexdigest()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            hed = root / 'kh2_first.hed'
+            for mode in (-2, -1, len(zlib.compress(original))):
+                payload = zlib.compress(original) if mode >= 0 else original
+                seed = struct.pack('<4i', len(original), 1, mode, 0)
+                if mode != -2:
+                    payload = decrypt_prefix(payload, egs_mask(seed))
+                record = seed + bytes(HD.size) + payload
+                hed.write_bytes(HED.pack(hashlib.md5(name.encode()).digest(), 0, len(record), len(original)))
+                hed.with_suffix('.pkg').write_bytes(record)
+                game = builder['Game'](root)
+                self.assertEqual(game.read(name, pin), original)
+                with self.assertRaises(ValueError):
+                    game.read(name, 'incorrect')
+
+    def test_delta(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            patch = Path(tmp) / 'delta'
+            magic = bytes.fromhex('72730236')
+            patch.write_bytes(lzma.compress(magic + bytes([69, 1, 3, 1, 33, 0])))
+            self.assertEqual(builder['apply_delta'](b'01234', patch), b'123!')
+            patch.write_bytes(lzma.compress(magic + bytes([69, 4, 3, 0])))
+            with self.assertRaises(ValueError):
+                builder['apply_delta'](b'01234', patch)
+
+
+if __name__ == '__main__':
+    unittest.main()

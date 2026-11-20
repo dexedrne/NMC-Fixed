@@ -1,0 +1,1341 @@
+{
+  "ard/us/es00.ard": {
+    "sha256": "be650154d76d9fdc2896b9f52546a70e4742a5349f1984bc32cbafc44bcc5966",
+    "source": "game",
+    "path": "ard/us/es00.ard",
+    "base": "d5bcd7c719e7728d12e6b3d645e5613a70d1a57155dc575d8a37c1b5c338bcd2",
+    "patch": "ard/us/es00.ard.rdiff.xz"
+  },
+  "ard/us/hb32.ard": {
+    "sha256": "05e124ff1d501de4ca6b0230b67329472f83a82af00e403636982ea5565d9601",
+    "source": "game",
+    "path": "ard/us/hb32.ard",
+    "base": "9a763b029c630cb30f8103662a8a94919c58ed5293c4e52b414c11fead55ac23",
+    "patch": "ard/us/hb32.ard.rdiff.xz"
+  },
+  "ard/us/hb33.ard": {
+    "sha256": "aa663c6901e68022b4b0a7f92cf7896e2fcae1a37807fad1eba221e3b2d8e2d3",
+    "source": "game",
+    "path": "ard/us/hb33.ard",
+    "base": "9cdbed8f86cabdb0df3af7278a1881445a563c62b98feae735d2de32e48c6c53",
+    "patch": "ard/us/hb33.ard.rdiff.xz"
+  },
+  "ard/us/hb34.ard": {
+    "sha256": "78bbef2851b06bfcbe94b92ae27b9ba06a452f44e6c4697025a45ec60328bbf7",
+    "source": "game",
+    "path": "ard/us/hb34.ard",
+    "base": "ff7b6ae53ade86a460f608445451a3905cddf91f469cacc6c0680f0e2b702dd6",
+    "patch": "ard/us/hb34.ard.rdiff.xz"
+  },
+  "ard/us/hb38.ard": {
+    "sha256": "e6d5f83ef4fa7ec19cbd1a43902da25a188491aa56e78a6fee3a7b566c5492b5",
+    "source": "game",
+    "path": "ard/us/hb38.ard",
+    "base": "ded9ec349f9211a072f571b1ffc542d65864479b63408000d629c41c696e616b",
+    "patch": "ard/us/hb38.ard.rdiff.xz"
+  },
+  "itempic/item-360.imd": {
+    "sha256": "f175dfca08cc539fbf44736474eb75a2367ad36b75c225876626208cdc672a1a",
+    "source": "game",
+    "path": "itempic/item-096.imd",
+    "base": "cef3bfd77ea5abb92e622cdfb282d8fc1e6797b71ad9a23097b1dcc2e2e12e63",
+    "patch": "itempic/item-360.imd.rdiff.xz"
+  },
+  "map/al05.map": {
+    "sha256": "d2080e286173891cf05e40e2c1586c4a2b4a23cf6b8baa683f3e2e62a7f92396",
+    "source": "game",
+    "path": "map/al05.map",
+    "base": "95d49aedee91b9e0abaf137c1c3a4ef4b3726751c10f77a2f8dcdcdaa580c3e7",
+    "patch": "map/al05.map.rdiff.xz"
+  },
+  "map/eh22.map": {
+    "sha256": "c05d0e9e117df4fdb742c5d000aeefb2738c23ec0a1e352c9e869d3ef85f9108",
+    "source": "game",
+    "path": "map/eh22.map",
+    "base": "fc53b590177eff2636eb7edebc86bab4d8d4d2cc2664c8430ac80b6cf77e8a88",
+    "patch": "map/eh22.map.rdiff.xz"
+  },
+  "msg/us/nm.bar": {
+    "sha256": "51b1e62d53b2065785657cb2de50337448cbd436872e66a4f3cc552151fcf0d2",
+    "source": "game",
+    "path": "msg/us/nm.bar",
+    "base": "bccc2f213559cfd5712a42be0c52b4153db27cf6949c6d83aa36ea7f9a5560f9",
+    "patch": "msg/us/nm.bar.rdiff.xz"
+  },
+  "obj/F_EX210.mdlx": {
+    "sha256": "3ea7d1a7a67cda944e48f4ab62a8a0feb97452ac0fb4f84131a30cd9f04bee84",
+    "source": "game",
+    "path": "obj/F_EX210.mdlx",
+    "base": "cb25717fe1b77d7335fd3d70b3ebdbbf0850718ba839345e316a0cf6e71406fb",
+    "patch": "obj/F_EX210.mdlx.rdiff.xz"
+  },
+  "obj/F_EX220.mdlx": {
+    "sha256": "6eca8aabb6253219874c77f385cc6aefa8fc23c7e9b267f1494563155bbec1ae",
+    "source": "game",
+    "path": "obj/F_EX220.mdlx",
+    "base": "cb25717fe1b77d7335fd3d70b3ebdbbf0850718ba839345e316a0cf6e71406fb",
+    "patch": "obj/F_EX220.mdlx.rdiff.xz"
+  },
+  "obj/F_EX230.mdlx": {
+    "sha256": "13f808a66a41e972e9d2d059d8d998fb64fdfd44300b19e140049586fa4c820f",
+    "source": "game",
+    "path": "obj/F_EX230.mdlx",
+    "base": "cb25717fe1b77d7335fd3d70b3ebdbbf0850718ba839345e316a0cf6e71406fb",
+    "patch": "obj/F_EX230.mdlx.rdiff.xz"
+  },
+  "obj/F_EX240.mdlx": {
+    "sha256": "791847b96fb01024c9acf016b1e092b216358920b17c6a12c3adeda67f4f4a70",
+    "source": "game",
+    "path": "obj/F_EX240.mdlx",
+    "base": "cb25717fe1b77d7335fd3d70b3ebdbbf0850718ba839345e316a0cf6e71406fb",
+    "patch": "obj/F_EX240.mdlx.rdiff.xz"
+  },
+  "obj/F_EX250.mdlx": {
+    "sha256": "f0e8b337f578b0b69347b80bfd0dadcfc2cf9db9e524d9a055f06fc105730283",
+    "source": "game",
+    "path": "obj/F_EX250.mdlx",
+    "base": "cb25717fe1b77d7335fd3d70b3ebdbbf0850718ba839345e316a0cf6e71406fb",
+    "patch": "obj/F_EX250.mdlx.rdiff.xz"
+  },
+  "obj/M_EX720_HB.mset": {
+    "sha256": "a6c029e4db935ef5c82a3881af3d94bc0dc051d869e20c2c96d1c9d69fc27c55",
+    "source": "game",
+    "path": "obj/M_EX720.mset"
+  },
+  "obj/N_CM000_BTL.mdlx": {
+    "sha256": "a981a524307829a70e5187af47ca7c0d0865f114dc90317412c6f65ba6eb15c5",
+    "source": "game",
+    "path": "obj/N_CM000_BTL.mdlx",
+    "base": "eeed386a828210ce647e2f9278465d23fd693714f996323ba822d50f1cd045b4",
+    "patch": "obj/N_CM000_BTL.mdlx.rdiff.xz"
+  },
+  "obj/P_EX102.a.us": {
+    "sha256": "078d6ffb200adbdda221b26d67eea5a348334b00c1bd0651ec2f1d10751a7cbd",
+    "source": "mod",
+    "path": "obj/P_EX100.a.us"
+  },
+  "obj/P_EX102.mdlx": {
+    "sha256": "39bfcf6e438980cea05da7a53716738135bbdd817926990325a20d2411a7f926",
+    "source": "mod",
+    "path": "obj/P_EX100.mdlx",
+    "base": "17f93357aab46149933061f8be79bc20db9b94c1c494a49ce659ca5619ba3261",
+    "patch": "obj/P_EX102.mdlx.rdiff.xz"
+  },
+  "obj/P_EX102.mset": {
+    "sha256": "1527945691fcd9f713a1f246a2fcf6760a5b311dbd1cf18d242473b9de2bf1d4",
+    "source": "mod",
+    "path": "obj/P_EX100.mset",
+    "base": "0726c497570b34c558cd347b8550d319035b0c284db34c4e1b01b592b0a9873f",
+    "patch": "obj/P_EX102.mset.rdiff.xz"
+  },
+  "obj/P_EX102_BTLF.a.us": {
+    "sha256": "ba58eda57744951caf8f0073d09567de9b05ed590ac6d4f1b6ced7ff474e592a",
+    "source": "mod",
+    "path": "obj/P_EX100_BTLF.a.us"
+  },
+  "obj/P_EX102_BTLF.mdlx": {
+    "sha256": "8b5100a6199ecc93a70b0fba3cbcc99d3fdbe1e837edb18df89f804ae20011db",
+    "source": "mod",
+    "path": "obj/P_EX100_BTLF.mdlx",
+    "base": "0a4744d2d76abb57b0bda0398de286617543e8b89dde12fccbe16324168cb0e3",
+    "patch": "obj/P_EX102_BTLF.mdlx.rdiff.xz"
+  },
+  "obj/P_EX102_BTLF.mset": {
+    "sha256": "dfcb2e944f71d4c0177e532f5c970568e688f9fc2435b3a3bd1867f693a2d9a2",
+    "source": "mod",
+    "path": "obj/P_EX100_KH1F.mset",
+    "base": "ac2b0e72e5c357ea3ba4dacd74ebe31e9bb1ff1b084a592531d98009e32db4f0",
+    "patch": "obj/P_EX102_BTLF.mset.rdiff.xz"
+  },
+  "obj/P_EX102_KH1F.a.us": {
+    "sha256": "ba58eda57744951caf8f0073d09567de9b05ed590ac6d4f1b6ced7ff474e592a",
+    "source": "mod",
+    "path": "obj/P_EX100_KH1F.a.us"
+  },
+  "obj/P_EX102_KH1F.mdlx": {
+    "sha256": "8b5100a6199ecc93a70b0fba3cbcc99d3fdbe1e837edb18df89f804ae20011db",
+    "source": "mod",
+    "path": "obj/P_EX100_KH1F.mdlx",
+    "base": "0a4744d2d76abb57b0bda0398de286617543e8b89dde12fccbe16324168cb0e3",
+    "patch": "obj/P_EX102_KH1F.mdlx.rdiff.xz"
+  },
+  "obj/P_EX102_KH1F.mset": {
+    "sha256": "dfcb2e944f71d4c0177e532f5c970568e688f9fc2435b3a3bd1867f693a2d9a2",
+    "source": "mod",
+    "path": "obj/P_EX100_KH1F.mset",
+    "base": "ac2b0e72e5c357ea3ba4dacd74ebe31e9bb1ff1b084a592531d98009e32db4f0",
+    "patch": "obj/P_EX102_KH1F.mset.rdiff.xz"
+  },
+  "obj/P_EX102_MAGF.a.us": {
+    "sha256": "6d74994205db95b981593f4c9e9a3d9865f75150fe7b68b75dcdcad54695d64e",
+    "source": "mod",
+    "path": "obj/P_EX100_MAGF.a.us"
+  },
+  "obj/P_EX102_MAGF.mdlx": {
+    "sha256": "780819f5865068916c821c0139c912dfea3c66170f8395ccd02c8a5ce546bddf",
+    "source": "mod",
+    "path": "obj/P_EX100_MAGF.mdlx",
+    "base": "3efee864d8579718518413293b553ed5ed80abce9826866d324af893ba77413a",
+    "patch": "obj/P_EX102_MAGF.mdlx.rdiff.xz"
+  },
+  "obj/P_EX102_MAGF.mset": {
+    "sha256": "ee1e3499ea101f99ff972a62faee919837d010e579a527a1c748be8e14499df7",
+    "source": "mod",
+    "path": "obj/P_EX100_MAGF.mset",
+    "base": "de359fa17eee816a500882df839d49b99d1af8814587820c0d2deb50a1cc6bca",
+    "patch": "obj/P_EX102_MAGF.mset.rdiff.xz"
+  },
+  "obj/P_EX102_ULTF.a.us": {
+    "sha256": "f85c9960fc506e00635de7a763907851bb12bc7aa84040510582132a2a2b3f5c",
+    "source": "mod",
+    "path": "obj/P_EX100_ULTF.a.us"
+  },
+  "obj/P_EX102_ULTF.mdlx": {
+    "sha256": "700d9d5073e6275a6f885b3282fb285d50ab899f91043713b3da9e3f1ca7b2e5",
+    "source": "mod",
+    "path": "obj/P_EX100_WI_ULTF.mdlx",
+    "base": "d0318c60410c9feaa4833e22c92a77b663994324608e4b6d05da286d249987f5",
+    "patch": "obj/P_EX102_ULTF.mdlx.rdiff.xz"
+  },
+  "obj/P_EX102_ULTF.mset": {
+    "sha256": "452391cd8c19647a158b312d4d1493432bfef7709266f9460de2de2663c4c053",
+    "source": "mod",
+    "path": "obj/P_EX100_ULTF.mset",
+    "base": "07f5e7f4b39e4b3ee27e65e433d666382aac6fb89b059abe9be9fd37b0c32ecf",
+    "patch": "obj/P_EX102_ULTF.mset.rdiff.xz"
+  },
+  "remastered/menu/us/ending.2ld/US_ending_2ld0.png": {
+    "sha256": "991b01c3cb3737d66e2e63b1b533dd1c3c0a7c07718594c4ebe7ac8d12b6bf86",
+    "source": "mod",
+    "path": "remastered/menu/us/ending.2ld/-0.png"
+  },
+  "remastered/menu/us/ending.2ld/US_ending_2ld1.png": {
+    "sha256": "345764f7f79ab9b22a2cf8aaa15a0a8a9c23acfcc3b97f8b9ab8d7df4f38f75c",
+    "source": "mod",
+    "path": "remastered/menu/us/ending.2ld/-1.png"
+  },
+  "remastered/menu/us/ending.2ld/US_ending_2ld2.png": {
+    "sha256": "2ba8a120d3f3d1589115c2f57567070116873bf273a58e3f29b28e53aad79702",
+    "source": "mod",
+    "path": "remastered/menu/us/ending.2ld/-2.png"
+  },
+  "remastered/menu/us/ending.2ld/US_ending_2ld3.png": {
+    "sha256": "8a4884ab422bdfdc8ab6dd5acec853c1be0133aba55d38bc788d962906fd0e17",
+    "source": "mod",
+    "path": "remastered/menu/us/ending.2ld/-3.png"
+  },
+  "remastered/menu/us/ending.2ld/US_ending_2ld4.png": {
+    "sha256": "b1f8a95d3750cf6f1fd5e3c5edb4502f76ffa1223720e2f316e7c61c295e43f5",
+    "source": "mod",
+    "path": "remastered/menu/us/ending.2ld/-4.png"
+  },
+  "remastered/menu/us/ending.2ld/US_ending_2ld5.png": {
+    "sha256": "a7e9f8d67968a1b354e763f0d7f287b6f249707ccfc886a62d504b7cb223a992",
+    "source": "mod",
+    "path": "remastered/menu/us/ending.2ld/-5.png"
+  },
+  "remastered/menu/us/ending.2ld/US_ending_2ld6.png": {
+    "sha256": "80353b7afa5832d4614e25bdbd1fee253e0e4cdd9140cc10b2e5f67e10013415",
+    "source": "mod",
+    "path": "remastered/menu/us/ending.2ld/-6.png"
+  },
+  "remastered/menu/us/ending.2ld/US_ending_2ld7.png": {
+    "sha256": "ff961caa39b8f7770b8469d71b741281a3c612aef4764dd42af1be6c92d6122e",
+    "source": "mod",
+    "path": "remastered/menu/us/ending.2ld/-7.png"
+  },
+  "remastered/obj/P_EX102.a.us/-0.dds": {
+    "sha256": "ae97506f517cc4bb35f0c34b12a487df752680dbb34ab37d1a642cfe4d77c9fa",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-0.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-1.dds": {
+    "sha256": "239b17d51b20bbad76a9619a5e2e7ff4df5a781fe2d18d6b4a66a3be6c28d852",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-1.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-10.dds": {
+    "sha256": "4469f68e43cfb68d492d78ab28fed2343062f9ed72c0d413bea6caf1b4227d44",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-10.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-11.dds": {
+    "sha256": "5ed3d87b1ba01d1cda0a55f397a13a9939279296c40f446ceaaab25ffebe2edd",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-11.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-12.dds": {
+    "sha256": "8a9a176450acc564a5b5ae804f3a020f8c7155ca974902e9606b0a02a1469a62",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-12.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-13.dds": {
+    "sha256": "c7d3e794b35e4c10c490a053a3cdbe92371ece474c1399edc72b7a471b9f7ee4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-13.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-14.dds": {
+    "sha256": "5b1aa56aab17b3d9b18e26f6082fe4e33b91a04815bc343b763d343a3c751ad9",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-14.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-15.dds": {
+    "sha256": "94db8c8d8f9c279842e49a2c88d8a1a55fba1b27b86e014a4a9947fd051c1b26",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-15.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-16.dds": {
+    "sha256": "3e7861ef8a143336213030b4101344f3d86c40d50851ab936a0494501177cb5a",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-16.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-17.dds": {
+    "sha256": "3db8ff413de521c16484f455d9d22d4f8aa0a435d5db1c14129477ddf36e4802",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-17.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-18.dds": {
+    "sha256": "d21a3e4543e14bc61e19dcf6de954adc7791b31f99769ec3c0189084675682d0",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-18.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-19.dds": {
+    "sha256": "0f30a511d578aa85c8d1f536187cbe26ae02aa6a28b63439c73a27c3ee6a91af",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-19.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-2.dds": {
+    "sha256": "e5b5b71b991aa2008cb599674367dbe6b8ad84558faf71dcf013a561fc9fc8ca",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-2.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-20.dds": {
+    "sha256": "a9ef3d9dbae712e64c2f07d24f91b3b20ff7066dd31fee695b6e8bf89e4e96bf",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-20.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-21.dds": {
+    "sha256": "d18a2993136d2f74eff157b03df803f42bd376f92e082707fe54369279807450",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-21.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-22.dds": {
+    "sha256": "4cd5675ce20b5cd296967f94ddd30fd4bdf4171bca9badbd09694ff068fc9855",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-22.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-23.dds": {
+    "sha256": "8986d526de516068f7fc67aa20b6105bc1a4c0a11e35422c50ba07e947839af2",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-23.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-24.dds": {
+    "sha256": "aa0161d9aa0573b96815984d6f0e66b19b0530398ff0f89f12b85d4dbae80946",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-24.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-25.dds": {
+    "sha256": "114fa48153997e4c7d6e500ea2b05bfc67c0eb93abfc471705a3b33d9e2a1cb6",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-25.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-26.dds": {
+    "sha256": "ed098f663bd844a18a25f7c234d61d49db6e3a18a0df8e7ef9d3a5bab5401a1b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-26.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-27.dds": {
+    "sha256": "e366974d2238b457c67002841f6c75ce81a9aaee8efafd5c818830e206fcc200",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-27.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-28.dds": {
+    "sha256": "76e6bb5d66e026a99e167ae12d8047020f1354f01d9bf23b0de94feed38a2d1c",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-28.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-29.dds": {
+    "sha256": "c48c196f593169ba8947f6b5fab5e3d40cd658e50f5379cef6bfe1c60fd6c7b5",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-29.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-3.dds": {
+    "sha256": "639fd5f4c13c952c590402d7cd25234b8f80da0699913299cd08d3ca9ad203f4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-3.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-30.dds": {
+    "sha256": "dfe589462a58dd2bef7873def38c7a56465ae2357e12ec9349d5c99daf9055b2",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-30.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-31.dds": {
+    "sha256": "0bf74de895fce309b77d3af6e884789371622de6aa425135a31be7f6291144f1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-31.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-32.dds": {
+    "sha256": "bca54bf27965b61520e4640d012e26030b4498a6dbb19a332529fbad2a2bea0b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-32.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-33.dds": {
+    "sha256": "886be5525ae15c5dc919da85dcb898886a62fd43cb4fdb9fc06c46ce6c343232",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-33.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-34.dds": {
+    "sha256": "a717fef985804a932a94df55a413ba3402593ecfba32d3c853b390b3f36b1c3c",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-34.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-35.dds": {
+    "sha256": "88d43d41131532cc6b0a2bb8d67dc8b6c5a23fc92e3fb8450b0c5614da190d97",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-35.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-36.dds": {
+    "sha256": "a23cf78b20b3bf89fb5bf79f989d1bf837d3598fbc1543e03a34c7ef0cd47fc1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-36.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-4.dds": {
+    "sha256": "8e0e0124155733853f09869c61dc91534f85b48cdafc4a365fb8ba94426f0ad1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-4.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-5.dds": {
+    "sha256": "6d5af5bc3fc9da01fc523ac4ad95f66b7c03b14650515418caef27bf45a85759",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-5.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-6.dds": {
+    "sha256": "6d643c619a797be8a9be0303111fa64746c547751956760ba923470cb7323fc4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-6.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-7.dds": {
+    "sha256": "3fda558b7f62a994873efdcef4e646a2827789247ca2e4be33ec2492cee6485e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-7.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-8.dds": {
+    "sha256": "3f11744d1b14e733e6e39fbcc428d37828b72b6c284aae92253334c51234b0c1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-8.dds"
+  },
+  "remastered/obj/P_EX102.a.us/-9.dds": {
+    "sha256": "da4071e5bd991dd894f60a688affb5acefd4ebe1047c550c9aabe79cb328e628",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100.a.us/-9.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-0.dds": {
+    "sha256": "108f710a1272363e72169d43a997ad2e81339455cd89737bab3984cf89fae553",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-0.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-1.dds": {
+    "sha256": "ae97506f517cc4bb35f0c34b12a487df752680dbb34ab37d1a642cfe4d77c9fa",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-1.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-10.dds": {
+    "sha256": "da4071e5bd991dd894f60a688affb5acefd4ebe1047c550c9aabe79cb328e628",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-10.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-11.dds": {
+    "sha256": "4469f68e43cfb68d492d78ab28fed2343062f9ed72c0d413bea6caf1b4227d44",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-11.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-12.dds": {
+    "sha256": "5ed3d87b1ba01d1cda0a55f397a13a9939279296c40f446ceaaab25ffebe2edd",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-12.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-13.dds": {
+    "sha256": "8a9a176450acc564a5b5ae804f3a020f8c7155ca974902e9606b0a02a1469a62",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-13.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-14.dds": {
+    "sha256": "c7d3e794b35e4c10c490a053a3cdbe92371ece474c1399edc72b7a471b9f7ee4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-14.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-15.dds": {
+    "sha256": "5b1aa56aab17b3d9b18e26f6082fe4e33b91a04815bc343b763d343a3c751ad9",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-15.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-16.dds": {
+    "sha256": "94db8c8d8f9c279842e49a2c88d8a1a55fba1b27b86e014a4a9947fd051c1b26",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-16.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-17.dds": {
+    "sha256": "3e7861ef8a143336213030b4101344f3d86c40d50851ab936a0494501177cb5a",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-17.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-18.dds": {
+    "sha256": "3db8ff413de521c16484f455d9d22d4f8aa0a435d5db1c14129477ddf36e4802",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-18.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-19.dds": {
+    "sha256": "d21a3e4543e14bc61e19dcf6de954adc7791b31f99769ec3c0189084675682d0",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-19.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-2.dds": {
+    "sha256": "239b17d51b20bbad76a9619a5e2e7ff4df5a781fe2d18d6b4a66a3be6c28d852",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-2.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-20.dds": {
+    "sha256": "0f30a511d578aa85c8d1f536187cbe26ae02aa6a28b63439c73a27c3ee6a91af",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-20.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-21.dds": {
+    "sha256": "a9ef3d9dbae712e64c2f07d24f91b3b20ff7066dd31fee695b6e8bf89e4e96bf",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-21.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-22.dds": {
+    "sha256": "d18a2993136d2f74eff157b03df803f42bd376f92e082707fe54369279807450",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-22.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-23.dds": {
+    "sha256": "4cd5675ce20b5cd296967f94ddd30fd4bdf4171bca9badbd09694ff068fc9855",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-23.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-24.dds": {
+    "sha256": "8986d526de516068f7fc67aa20b6105bc1a4c0a11e35422c50ba07e947839af2",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-24.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-25.dds": {
+    "sha256": "f79c8b3f6b4c3ab66ab4e8357b2ac15e0558aa23eeb5449cd041560db0128a93",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-25.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-26.dds": {
+    "sha256": "d21a3e4543e14bc61e19dcf6de954adc7791b31f99769ec3c0189084675682d0",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-26.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-27.dds": {
+    "sha256": "efe2bb645149045e84b481aa5c6b68fe01ec6092f998c907d3ead5d545a750f1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-27.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-28.dds": {
+    "sha256": "1368d026dd6d7b90cb13b8c5252e9cf9d849a60ccc2533c65697261420c737eb",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-28.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-29.dds": {
+    "sha256": "4cd5675ce20b5cd296967f94ddd30fd4bdf4171bca9badbd09694ff068fc9855",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-29.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-3.dds": {
+    "sha256": "e5b5b71b991aa2008cb599674367dbe6b8ad84558faf71dcf013a561fc9fc8ca",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-3.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-30.dds": {
+    "sha256": "2f99086bb3949c7db89a487b64ef71810dd0a8c349c1fce3e06f0026c7572582",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-30.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-31.dds": {
+    "sha256": "f6b11880ae0b25944e9c07f4e85b2d5d4564a618c91a166f92c2ed6ef90627b7",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-31.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-32.dds": {
+    "sha256": "f3f2607f2a403deb172d20991ab57527f2374f6588a962136cf7ec09e5a15a6e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-32.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-33.dds": {
+    "sha256": "56adcc2addfce7a6a1b8565ab38ca761f02127e7ab3879cd64549f2fae7cfa0f",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-33.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-34.dds": {
+    "sha256": "a14ffbd083ce114d36a1b22f042ac957aa7d6a94097776f92b7c39eb09e740a9",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-34.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-35.dds": {
+    "sha256": "a5709e0258efbfe0b4b016e24d300257873cfd9581fe7a7c9d00b6ef4609190b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-35.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-36.dds": {
+    "sha256": "ed098f663bd844a18a25f7c234d61d49db6e3a18a0df8e7ef9d3a5bab5401a1b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-36.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-37.dds": {
+    "sha256": "e366974d2238b457c67002841f6c75ce81a9aaee8efafd5c818830e206fcc200",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-37.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-38.dds": {
+    "sha256": "76e6bb5d66e026a99e167ae12d8047020f1354f01d9bf23b0de94feed38a2d1c",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-38.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-39.dds": {
+    "sha256": "bca54bf27965b61520e4640d012e26030b4498a6dbb19a332529fbad2a2bea0b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-39.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-4.dds": {
+    "sha256": "639fd5f4c13c952c590402d7cd25234b8f80da0699913299cd08d3ca9ad203f4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-4.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-40.dds": {
+    "sha256": "886be5525ae15c5dc919da85dcb898886a62fd43cb4fdb9fc06c46ce6c343232",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-40.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-41.dds": {
+    "sha256": "b8a22fa16d91686935cf1406b01fecae3d1dba9e9de874dd2cf96220c6f4b167",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-41.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-42.dds": {
+    "sha256": "46985b070d909a2cf6a003192ba89004c0cc8825ea1b346bd2df8f644a6d87f6",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-42.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-43.dds": {
+    "sha256": "3e1e3561466ee3053c131e3003ef44532b36d971c285df6077bd3adc032884a3",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-43.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-44.dds": {
+    "sha256": "d18a2993136d2f74eff157b03df803f42bd376f92e082707fe54369279807450",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-44.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-45.dds": {
+    "sha256": "083459f0c3d7d5588178018e5c92db5c3e64835dedcded8929f4cb5df353ee5e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-45.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-46.dds": {
+    "sha256": "b8a22fa16d91686935cf1406b01fecae3d1dba9e9de874dd2cf96220c6f4b167",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-46.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-47.dds": {
+    "sha256": "b39af1ac348848b811e94de0c038ef59f1fef0e514eaa73486d7c853bf042bf1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-47.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-5.dds": {
+    "sha256": "8e0e0124155733853f09869c61dc91534f85b48cdafc4a365fb8ba94426f0ad1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-5.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-6.dds": {
+    "sha256": "6d5af5bc3fc9da01fc523ac4ad95f66b7c03b14650515418caef27bf45a85759",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-6.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-7.dds": {
+    "sha256": "6d643c619a797be8a9be0303111fa64746c547751956760ba923470cb7323fc4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-7.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-8.dds": {
+    "sha256": "3fda558b7f62a994873efdcef4e646a2827789247ca2e4be33ec2492cee6485e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-8.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/-9.dds": {
+    "sha256": "3f11744d1b14e733e6e39fbcc428d37828b72b6c284aae92253334c51234b0c1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/-9.dds"
+  },
+  "remastered/obj/P_EX102_BTLF.a.us/voice/battle/us/lnd": {
+    "sha256": "f0669f30ee6c0f1c3850c30bd8e44e95f5fc9268739d660d752ff8f033a06d39",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_BTLF.a.us/voice/battle/us/lnd"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-0.dds": {
+    "sha256": "108f710a1272363e72169d43a997ad2e81339455cd89737bab3984cf89fae553",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-0.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-1.dds": {
+    "sha256": "ae97506f517cc4bb35f0c34b12a487df752680dbb34ab37d1a642cfe4d77c9fa",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-1.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-10.dds": {
+    "sha256": "da4071e5bd991dd894f60a688affb5acefd4ebe1047c550c9aabe79cb328e628",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-10.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-11.dds": {
+    "sha256": "4469f68e43cfb68d492d78ab28fed2343062f9ed72c0d413bea6caf1b4227d44",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-11.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-12.dds": {
+    "sha256": "5ed3d87b1ba01d1cda0a55f397a13a9939279296c40f446ceaaab25ffebe2edd",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-12.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-13.dds": {
+    "sha256": "8a9a176450acc564a5b5ae804f3a020f8c7155ca974902e9606b0a02a1469a62",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-13.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-14.dds": {
+    "sha256": "c7d3e794b35e4c10c490a053a3cdbe92371ece474c1399edc72b7a471b9f7ee4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-14.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-15.dds": {
+    "sha256": "5b1aa56aab17b3d9b18e26f6082fe4e33b91a04815bc343b763d343a3c751ad9",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-15.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-16.dds": {
+    "sha256": "94db8c8d8f9c279842e49a2c88d8a1a55fba1b27b86e014a4a9947fd051c1b26",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-16.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-17.dds": {
+    "sha256": "3e7861ef8a143336213030b4101344f3d86c40d50851ab936a0494501177cb5a",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-17.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-18.dds": {
+    "sha256": "3db8ff413de521c16484f455d9d22d4f8aa0a435d5db1c14129477ddf36e4802",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-18.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-19.dds": {
+    "sha256": "d21a3e4543e14bc61e19dcf6de954adc7791b31f99769ec3c0189084675682d0",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-19.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-2.dds": {
+    "sha256": "239b17d51b20bbad76a9619a5e2e7ff4df5a781fe2d18d6b4a66a3be6c28d852",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-2.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-20.dds": {
+    "sha256": "0f30a511d578aa85c8d1f536187cbe26ae02aa6a28b63439c73a27c3ee6a91af",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-20.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-21.dds": {
+    "sha256": "a9ef3d9dbae712e64c2f07d24f91b3b20ff7066dd31fee695b6e8bf89e4e96bf",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-21.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-22.dds": {
+    "sha256": "d18a2993136d2f74eff157b03df803f42bd376f92e082707fe54369279807450",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-22.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-23.dds": {
+    "sha256": "4cd5675ce20b5cd296967f94ddd30fd4bdf4171bca9badbd09694ff068fc9855",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-23.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-24.dds": {
+    "sha256": "8986d526de516068f7fc67aa20b6105bc1a4c0a11e35422c50ba07e947839af2",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-24.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-25.dds": {
+    "sha256": "f79c8b3f6b4c3ab66ab4e8357b2ac15e0558aa23eeb5449cd041560db0128a93",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-25.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-26.dds": {
+    "sha256": "d21a3e4543e14bc61e19dcf6de954adc7791b31f99769ec3c0189084675682d0",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-26.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-27.dds": {
+    "sha256": "efe2bb645149045e84b481aa5c6b68fe01ec6092f998c907d3ead5d545a750f1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-27.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-28.dds": {
+    "sha256": "1368d026dd6d7b90cb13b8c5252e9cf9d849a60ccc2533c65697261420c737eb",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-28.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-29.dds": {
+    "sha256": "4cd5675ce20b5cd296967f94ddd30fd4bdf4171bca9badbd09694ff068fc9855",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-29.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-3.dds": {
+    "sha256": "e5b5b71b991aa2008cb599674367dbe6b8ad84558faf71dcf013a561fc9fc8ca",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-3.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-30.dds": {
+    "sha256": "2f99086bb3949c7db89a487b64ef71810dd0a8c349c1fce3e06f0026c7572582",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-30.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-31.dds": {
+    "sha256": "f6b11880ae0b25944e9c07f4e85b2d5d4564a618c91a166f92c2ed6ef90627b7",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-31.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-32.dds": {
+    "sha256": "f3f2607f2a403deb172d20991ab57527f2374f6588a962136cf7ec09e5a15a6e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-32.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-33.dds": {
+    "sha256": "56adcc2addfce7a6a1b8565ab38ca761f02127e7ab3879cd64549f2fae7cfa0f",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-33.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-34.dds": {
+    "sha256": "a14ffbd083ce114d36a1b22f042ac957aa7d6a94097776f92b7c39eb09e740a9",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-34.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-35.dds": {
+    "sha256": "a5709e0258efbfe0b4b016e24d300257873cfd9581fe7a7c9d00b6ef4609190b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-35.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-36.dds": {
+    "sha256": "ed098f663bd844a18a25f7c234d61d49db6e3a18a0df8e7ef9d3a5bab5401a1b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-36.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-37.dds": {
+    "sha256": "e366974d2238b457c67002841f6c75ce81a9aaee8efafd5c818830e206fcc200",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-37.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-38.dds": {
+    "sha256": "76e6bb5d66e026a99e167ae12d8047020f1354f01d9bf23b0de94feed38a2d1c",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-38.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-39.dds": {
+    "sha256": "bca54bf27965b61520e4640d012e26030b4498a6dbb19a332529fbad2a2bea0b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-39.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-4.dds": {
+    "sha256": "639fd5f4c13c952c590402d7cd25234b8f80da0699913299cd08d3ca9ad203f4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-4.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-40.dds": {
+    "sha256": "886be5525ae15c5dc919da85dcb898886a62fd43cb4fdb9fc06c46ce6c343232",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-40.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-41.dds": {
+    "sha256": "b8a22fa16d91686935cf1406b01fecae3d1dba9e9de874dd2cf96220c6f4b167",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-41.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-42.dds": {
+    "sha256": "46985b070d909a2cf6a003192ba89004c0cc8825ea1b346bd2df8f644a6d87f6",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-42.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-43.dds": {
+    "sha256": "3e1e3561466ee3053c131e3003ef44532b36d971c285df6077bd3adc032884a3",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-43.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-44.dds": {
+    "sha256": "d18a2993136d2f74eff157b03df803f42bd376f92e082707fe54369279807450",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-44.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-45.dds": {
+    "sha256": "083459f0c3d7d5588178018e5c92db5c3e64835dedcded8929f4cb5df353ee5e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-45.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-46.dds": {
+    "sha256": "b8a22fa16d91686935cf1406b01fecae3d1dba9e9de874dd2cf96220c6f4b167",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-46.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-47.dds": {
+    "sha256": "b39af1ac348848b811e94de0c038ef59f1fef0e514eaa73486d7c853bf042bf1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-47.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-5.dds": {
+    "sha256": "8e0e0124155733853f09869c61dc91534f85b48cdafc4a365fb8ba94426f0ad1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-5.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-6.dds": {
+    "sha256": "6d5af5bc3fc9da01fc523ac4ad95f66b7c03b14650515418caef27bf45a85759",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-6.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-7.dds": {
+    "sha256": "6d643c619a797be8a9be0303111fa64746c547751956760ba923470cb7323fc4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-7.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-8.dds": {
+    "sha256": "3fda558b7f62a994873efdcef4e646a2827789247ca2e4be33ec2492cee6485e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-8.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/-9.dds": {
+    "sha256": "3f11744d1b14e733e6e39fbcc428d37828b72b6c284aae92253334c51234b0c1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/-9.dds"
+  },
+  "remastered/obj/P_EX102_KH1F.a.us/voice/battle/us/lnd": {
+    "sha256": "f0669f30ee6c0f1c3850c30bd8e44e95f5fc9268739d660d752ff8f033a06d39",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_KH1F.a.us/voice/battle/us/lnd"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-0.dds": {
+    "sha256": "ae97506f517cc4bb35f0c34b12a487df752680dbb34ab37d1a642cfe4d77c9fa",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-0.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-1.dds": {
+    "sha256": "239b17d51b20bbad76a9619a5e2e7ff4df5a781fe2d18d6b4a66a3be6c28d852",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-1.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-10.dds": {
+    "sha256": "4469f68e43cfb68d492d78ab28fed2343062f9ed72c0d413bea6caf1b4227d44",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-10.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-11.dds": {
+    "sha256": "5ed3d87b1ba01d1cda0a55f397a13a9939279296c40f446ceaaab25ffebe2edd",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-11.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-12.dds": {
+    "sha256": "8a9a176450acc564a5b5ae804f3a020f8c7155ca974902e9606b0a02a1469a62",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-12.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-13.dds": {
+    "sha256": "c7d3e794b35e4c10c490a053a3cdbe92371ece474c1399edc72b7a471b9f7ee4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-13.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-14.dds": {
+    "sha256": "5b1aa56aab17b3d9b18e26f6082fe4e33b91a04815bc343b763d343a3c751ad9",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-14.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-15.dds": {
+    "sha256": "94db8c8d8f9c279842e49a2c88d8a1a55fba1b27b86e014a4a9947fd051c1b26",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-15.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-16.dds": {
+    "sha256": "3e7861ef8a143336213030b4101344f3d86c40d50851ab936a0494501177cb5a",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-16.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-17.dds": {
+    "sha256": "3db8ff413de521c16484f455d9d22d4f8aa0a435d5db1c14129477ddf36e4802",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-17.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-18.dds": {
+    "sha256": "ab09671f2464c76051e03c1eac9a6afc47a842031de9ff1309093491bb403446",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-18.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-19.dds": {
+    "sha256": "10a4d06599f6369f48740d70edbb2dfc32aa1a07d92d90afd5a49ce45031a9b9",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-19.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-2.dds": {
+    "sha256": "e5b5b71b991aa2008cb599674367dbe6b8ad84558faf71dcf013a561fc9fc8ca",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-2.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-20.dds": {
+    "sha256": "d21a3e4543e14bc61e19dcf6de954adc7791b31f99769ec3c0189084675682d0",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-20.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-21.dds": {
+    "sha256": "0f30a511d578aa85c8d1f536187cbe26ae02aa6a28b63439c73a27c3ee6a91af",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-21.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-22.dds": {
+    "sha256": "4b67a12de1268ecbfef981c7cefdc53edd6a2a8bddfd64f85dc4d4da8b8d14ef",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-22.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-23.dds": {
+    "sha256": "c455e4ae4a40dc41e49b00a8ae3ac08aef5110ccb22922eeff8561a29fcd3428",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-23.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-24.dds": {
+    "sha256": "3a7c1502185ce8d7f886e1e1aff1a54ba482d1b76784eec834c1ce79ed10415b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-24.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-25.dds": {
+    "sha256": "083459f0c3d7d5588178018e5c92db5c3e64835dedcded8929f4cb5df353ee5e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-25.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-26.dds": {
+    "sha256": "0bf74de895fce309b77d3af6e884789371622de6aa425135a31be7f6291144f1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-26.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-27.dds": {
+    "sha256": "4b67a12de1268ecbfef981c7cefdc53edd6a2a8bddfd64f85dc4d4da8b8d14ef",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-27.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-28.dds": {
+    "sha256": "ba602a15c12d57103be56652fe0f24e2f40fa794d4304333ba165e55c1875724",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-28.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-29.dds": {
+    "sha256": "95af1789df080ceb383d19bd50ff5a2d42975532d56b43f7b482473fcfe890ff",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-29.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-3.dds": {
+    "sha256": "639fd5f4c13c952c590402d7cd25234b8f80da0699913299cd08d3ca9ad203f4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-3.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-30.dds": {
+    "sha256": "d43509bd5ff0e7b0aa1177867f18c2be342d7b7f9df36580b452285bdaaa43a7",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-30.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-31.dds": {
+    "sha256": "8a9a176450acc564a5b5ae804f3a020f8c7155ca974902e9606b0a02a1469a62",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-31.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-32.dds": {
+    "sha256": "9da3c637ae321b3ba45607a3d4c580f815d56e24860e8ea984fdb58851732d8b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-32.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-33.dds": {
+    "sha256": "c612955cfc94c65345d3aee4d5d09f5c879a2237231b979e464311dcd76f47da",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-33.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-34.dds": {
+    "sha256": "50f35b921bde4bdb17c2c205ea0d65f14e3c36739f6b2a41daf0fc532e66e851",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-34.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-35.dds": {
+    "sha256": "ed098f663bd844a18a25f7c234d61d49db6e3a18a0df8e7ef9d3a5bab5401a1b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-35.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-36.dds": {
+    "sha256": "e366974d2238b457c67002841f6c75ce81a9aaee8efafd5c818830e206fcc200",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-36.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-37.dds": {
+    "sha256": "76e6bb5d66e026a99e167ae12d8047020f1354f01d9bf23b0de94feed38a2d1c",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-37.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-38.dds": {
+    "sha256": "b39af1ac348848b811e94de0c038ef59f1fef0e514eaa73486d7c853bf042bf1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-38.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-4.dds": {
+    "sha256": "8e0e0124155733853f09869c61dc91534f85b48cdafc4a365fb8ba94426f0ad1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-4.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-5.dds": {
+    "sha256": "6d5af5bc3fc9da01fc523ac4ad95f66b7c03b14650515418caef27bf45a85759",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-5.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-6.dds": {
+    "sha256": "6d643c619a797be8a9be0303111fa64746c547751956760ba923470cb7323fc4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-6.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-7.dds": {
+    "sha256": "3fda558b7f62a994873efdcef4e646a2827789247ca2e4be33ec2492cee6485e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-7.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-8.dds": {
+    "sha256": "3f11744d1b14e733e6e39fbcc428d37828b72b6c284aae92253334c51234b0c1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-8.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/-9.dds": {
+    "sha256": "da4071e5bd991dd894f60a688affb5acefd4ebe1047c550c9aabe79cb328e628",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/-9.dds"
+  },
+  "remastered/obj/P_EX102_MAGF.a.us/voice/battle/us/bladeless": {
+    "sha256": "ef2664056b3461f3a81eca886e4b16b71b97eba4fd67870e55d6b6d2d06d28cb",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_MAGF.a.us/voice/battle/us/bladeless"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-0.dds": {
+    "sha256": "ae97506f517cc4bb35f0c34b12a487df752680dbb34ab37d1a642cfe4d77c9fa",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-0.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-1.dds": {
+    "sha256": "239b17d51b20bbad76a9619a5e2e7ff4df5a781fe2d18d6b4a66a3be6c28d852",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-1.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-10.dds": {
+    "sha256": "4469f68e43cfb68d492d78ab28fed2343062f9ed72c0d413bea6caf1b4227d44",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-10.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-11.dds": {
+    "sha256": "5ed3d87b1ba01d1cda0a55f397a13a9939279296c40f446ceaaab25ffebe2edd",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-11.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-12.dds": {
+    "sha256": "8a9a176450acc564a5b5ae804f3a020f8c7155ca974902e9606b0a02a1469a62",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-12.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-13.dds": {
+    "sha256": "c7d3e794b35e4c10c490a053a3cdbe92371ece474c1399edc72b7a471b9f7ee4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-13.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-14.dds": {
+    "sha256": "5b1aa56aab17b3d9b18e26f6082fe4e33b91a04815bc343b763d343a3c751ad9",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-14.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-15.dds": {
+    "sha256": "94db8c8d8f9c279842e49a2c88d8a1a55fba1b27b86e014a4a9947fd051c1b26",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-15.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-16.dds": {
+    "sha256": "3e7861ef8a143336213030b4101344f3d86c40d50851ab936a0494501177cb5a",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-16.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-17.dds": {
+    "sha256": "3db8ff413de521c16484f455d9d22d4f8aa0a435d5db1c14129477ddf36e4802",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-17.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-18.dds": {
+    "sha256": "d21a3e4543e14bc61e19dcf6de954adc7791b31f99769ec3c0189084675682d0",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-18.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-19.dds": {
+    "sha256": "0f30a511d578aa85c8d1f536187cbe26ae02aa6a28b63439c73a27c3ee6a91af",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-19.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-2.dds": {
+    "sha256": "e5b5b71b991aa2008cb599674367dbe6b8ad84558faf71dcf013a561fc9fc8ca",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-2.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-20.dds": {
+    "sha256": "a9ef3d9dbae712e64c2f07d24f91b3b20ff7066dd31fee695b6e8bf89e4e96bf",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-20.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-21.dds": {
+    "sha256": "d18a2993136d2f74eff157b03df803f42bd376f92e082707fe54369279807450",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-21.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-22.dds": {
+    "sha256": "4cd5675ce20b5cd296967f94ddd30fd4bdf4171bca9badbd09694ff068fc9855",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-22.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-23.dds": {
+    "sha256": "8986d526de516068f7fc67aa20b6105bc1a4c0a11e35422c50ba07e947839af2",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-23.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-24.dds": {
+    "sha256": "f79c8b3f6b4c3ab66ab4e8357b2ac15e0558aa23eeb5449cd041560db0128a93",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-24.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-25.dds": {
+    "sha256": "d21a3e4543e14bc61e19dcf6de954adc7791b31f99769ec3c0189084675682d0",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-25.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-26.dds": {
+    "sha256": "efe2bb645149045e84b481aa5c6b68fe01ec6092f998c907d3ead5d545a750f1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-26.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-27.dds": {
+    "sha256": "1368d026dd6d7b90cb13b8c5252e9cf9d849a60ccc2533c65697261420c737eb",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-27.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-28.dds": {
+    "sha256": "4cd5675ce20b5cd296967f94ddd30fd4bdf4171bca9badbd09694ff068fc9855",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-28.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-29.dds": {
+    "sha256": "2f99086bb3949c7db89a487b64ef71810dd0a8c349c1fce3e06f0026c7572582",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-29.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-3.dds": {
+    "sha256": "639fd5f4c13c952c590402d7cd25234b8f80da0699913299cd08d3ca9ad203f4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-3.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-30.dds": {
+    "sha256": "d21a3e4543e14bc61e19dcf6de954adc7791b31f99769ec3c0189084675682d0",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-30.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-31.dds": {
+    "sha256": "0f30a511d578aa85c8d1f536187cbe26ae02aa6a28b63439c73a27c3ee6a91af",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-31.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-32.dds": {
+    "sha256": "083459f0c3d7d5588178018e5c92db5c3e64835dedcded8929f4cb5df353ee5e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-32.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-33.dds": {
+    "sha256": "6de95049fdc9f7aadd670fbf46b4281c434fc94260d6194bdc142018c0853d07",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-33.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-34.dds": {
+    "sha256": "ed098f663bd844a18a25f7c234d61d49db6e3a18a0df8e7ef9d3a5bab5401a1b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-34.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-35.dds": {
+    "sha256": "e366974d2238b457c67002841f6c75ce81a9aaee8efafd5c818830e206fcc200",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-35.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-36.dds": {
+    "sha256": "76e6bb5d66e026a99e167ae12d8047020f1354f01d9bf23b0de94feed38a2d1c",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-36.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-37.dds": {
+    "sha256": "f3f2607f2a403deb172d20991ab57527f2374f6588a962136cf7ec09e5a15a6e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-37.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-38.dds": {
+    "sha256": "56adcc2addfce7a6a1b8565ab38ca761f02127e7ab3879cd64549f2fae7cfa0f",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-38.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-39.dds": {
+    "sha256": "a14ffbd083ce114d36a1b22f042ac957aa7d6a94097776f92b7c39eb09e740a9",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-39.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-4.dds": {
+    "sha256": "8e0e0124155733853f09869c61dc91534f85b48cdafc4a365fb8ba94426f0ad1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-4.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-40.dds": {
+    "sha256": "a5709e0258efbfe0b4b016e24d300257873cfd9581fe7a7c9d00b6ef4609190b",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-40.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-41.dds": {
+    "sha256": "a23cf78b20b3bf89fb5bf79f989d1bf837d3598fbc1543e03a34c7ef0cd47fc1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-41.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-5.dds": {
+    "sha256": "6d5af5bc3fc9da01fc523ac4ad95f66b7c03b14650515418caef27bf45a85759",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-5.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-6.dds": {
+    "sha256": "6d643c619a797be8a9be0303111fa64746c547751956760ba923470cb7323fc4",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-6.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-7.dds": {
+    "sha256": "3fda558b7f62a994873efdcef4e646a2827789247ca2e4be33ec2492cee6485e",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-7.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-8.dds": {
+    "sha256": "3f11744d1b14e733e6e39fbcc428d37828b72b6c284aae92253334c51234b0c1",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-8.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/-9.dds": {
+    "sha256": "da4071e5bd991dd894f60a688affb5acefd4ebe1047c550c9aabe79cb328e628",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/-9.dds"
+  },
+  "remastered/obj/P_EX102_ULTF.a.us/voice/battle/us/awakened": {
+    "sha256": "3c368c71edb5adec4f719838f24e24b2992154b16e7b7d4d5e41836e77d1c70a",
+    "source": "mod",
+    "path": "remastered/obj/P_EX100_ULTF.a.us/voice/battle/us/awakened"
+  },
+  "rmc-package-1": {
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "text": "1\n"
+  }
+}
