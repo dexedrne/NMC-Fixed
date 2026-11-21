@@ -28,3 +28,13 @@ At New Game / Load, press **R1 / RB** or **F2**. In the field, hold **L3** or **
 | Controller | View bindings in the menu. Use Steam Input to remap them. |
 
 For more control, edit `dll/rmc.ini` and restart. Under `[gameplay]`, `ps2_castle`, `ps2_final_one_hp` and `ending_pause` can each be switched off. The other sections cover camera distance, difficulty and damage multipliers, gravity, Anti Form, Drive growth and limits, shortcuts, retry, save-point recovery, shops, world travel, debug controls and memory settings.
+
+## moving a PS2 save over
+
+Played the PS2 version in PCSX2? [kh2fm-save-converter](https://github.com/dexedrne/kh2fm-save-converter) copies a Final Mix campaign from your memory card into a free Load Game slot of the Steam save. Use its `--nmc-rmc` option for a save from the PS2 version of the mod, so Light & Dark and its off-hand keyblade carry over correctly.
+
+## more kingdom hearts stuff
+
+- [Nobody May Cry: Recompiled](https://github.com/dexedrne/nmc-recomp): the game and the mod recompiled to run natively on iPhone, macOS and Linux
+- [nmc-decomposed](https://github.com/dexedrne/nmc-decomposed): the mod as readable patches, rebuilt from your own copy of the game
+- [kh2fm-save-converter](https://github.com/dexedrne/kh2fm-save-converter): bring a PS2 (PCSX2) Final Mix save into the Steam version
