@@ -35,8 +35,9 @@ Played the PS2 version in PCSX2? [kh2fm-save-converter](https://github.com/dexed
 
 ## more kingdom hearts stuff
 
+- [Friends May Cry](https://github.com/dexedrne/friends-may-cry) adds Xion and Axel’s movesets, campaign character switching in Friends Are Everything, and Arena Practice and Network Versus. [Windows Arena Preview 48](https://github.com/dexedrne/friends-may-cry/releases/tag/v0.1.6-preview.48)
 - [Roxas May Cry](https://github.com/dexedrne/roxas-may-cry): the Roxas campaign played to the end, built on your PC from your own game files
 - [Nobody May Cry: Recompiled](https://github.com/dexedrne/nmc-recomp): the game and the mod recompiled to run natively on iPhone, macOS and Linux
 - [nmc-decomposed](https://github.com/dexedrne/nmc-decomposed): the mod as readable patches, rebuilt from your own copy of the game
 - [kh2fm-save-converter](https://github.com/dexedrne/kh2fm-save-converter): bring a PS2 (PCSX2) Final Mix save into the Steam version
-- [358/2 Days on iPhone](https://github.com/dexedrne/khdays-port/tree/ios) (work in progress): the native Days port brought to iPhone and iPad, dual screens, touch and controllers
+- [358/2 Days on iPhone](https://github.com/dexedrne/khdays-port/tree/ios) (work in progress): the [native Days PC port](https://github.com/dexedrne/khdays-port) on iPhone and iPad, with single-screen play, touch, and controller support
